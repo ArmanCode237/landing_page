@@ -1,4 +1,6 @@
 import { FaGithub, FaLinkedin, FaArrowDown } from "react-icons/fa";
+import SkillCard from "../components/SkillCard";
+
 
 export default function Home() {
   return (
@@ -76,10 +78,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
-      <div className="flex justify-center pb-10 animate-bounce">
-        <FaArrowDown className="text-cyan-400 text-2xl" />
-      </div>
     </main>
   );
 }

@@ -10,7 +10,8 @@ import {
   SiMysql,
 } from "react-icons/si";
 
-export default function Skills() {
+
+export default function SkillCard() {
   const skills = [
     { name: "React", icon: <FaReact size={50} /> },
     { name: "Node.js", icon: <FaNodeJs size={50} /> },
