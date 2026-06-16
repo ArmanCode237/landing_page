@@ -4,8 +4,7 @@ import SkillCard from "../components/SkillCard";
 
 export default function Home() {
   return (
-    <main className="page-enter">
-      <section className="min-h-screen flex items-center justify-center px-6">
+      <section className="max-w-6xl mx-auto px-6 py-32 page-enter text-slate-100 selection:bg-sky-500 selection:text-white">
         <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
           
           {/* Texto */}
@@ -78,6 +77,5 @@ export default function Home() {
           </div>
         </div>
       </section>
-    </main>
   );
 }
