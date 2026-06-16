@@ -13,6 +13,7 @@ import Photography from "../pages/projects/Photography";
 import VideoEditing from "../pages/projects/VideoEditing";
 import VFX from "../pages/projects/VFX";
 import Modeling3D from "../pages/projects/Modeling3D";
+import Multimedia from "../pages/projects/Multimedia";
 
 export default function AppRouter() {
   return (
@@ -52,6 +53,11 @@ export default function AppRouter() {
         <Route
           path="/projects/3d"
           element={<Modeling3D />}
+        />
+
+        <Route
+          path="/projects/multimedia"
+          element={<Multimedia />}
         />
 
         <Route

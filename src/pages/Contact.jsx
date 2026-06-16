@@ -8,7 +8,7 @@ export default function Contact() {
   return (
     <section
       id="contact"
-      className="max-w-4xl mx-auto py-28 px-6"
+      className="max-w-4xl mx-auto py-28 px-6 page-enter"
     >
       <h2 className="text-4xl font-bold mb-12">
         Contacto

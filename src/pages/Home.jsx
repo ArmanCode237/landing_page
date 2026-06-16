@@ -4,7 +4,7 @@ import SkillCard from "../components/SkillCard";
 
 export default function Home() {
   return (
-    <main>
+    <main className="page-enter">
       <section className="min-h-screen flex items-center justify-center px-6">
         <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
           
@@ -26,21 +26,21 @@ export default function Home() {
             </h2>
 
             <p className="mt-6 text-slate-400 text-lg leading-relaxed">
-              Desarrollo soluciones web modernas, infraestructura TI y
-              proyectos multimedia. Me enfoco en crear experiencias
-              eficientes, escalables y visualmente atractivas.
+              Soy un ingeniero multimedia con multiples habilidades, me especializo en el desarrollo web Frontend, modelado 3D,
+              Edición de vídeo y fotografía. Actualmente me encuentro egresado de mis estudios superiores a la espera de recibir
+              mis papeles oficiales, sin embargo, cuento con años de experiencia en las habilidades ya mencionadas.
             </p>
 
             <div className="flex flex-wrap gap-4 mt-8">
               <a
-                href="#projects"
+                href="projects"
                 className="bg-cyan-500 hover:bg-cyan-400 px-6 py-3 rounded-xl font-semibold transition"
               >
                 Ver Proyectos
               </a>
 
               <a
-                href="#contact"
+                href="contact"
                 className="border border-cyan-500 text-cyan-400 hover:bg-cyan-500 hover:text-black px-6 py-3 rounded-xl font-semibold transition"
               >
                 Contactarme
@@ -56,7 +56,7 @@ export default function Home() {
               </a>
 
               <a
-                href="#"
+                href="https://www.linkedin.com/in/armando-garc%C3%ADa-299096385/"
                 className="hover:text-cyan-400 transition"
               >
                 <FaLinkedin />
@@ -69,11 +69,11 @@ export default function Home() {
             <div className="relative">
               <div className="absolute inset-0 blur-3xl bg-cyan-500/20 rounded-full"></div>
 
-              <img
-                src="https://placehold.co/400x400"
-                alt="Perfil"
-                className="relative w-72 md:w-96 rounded-full border-4 border-cyan-500 shadow-2xl"
-              />
+            <img
+              src="/images/myImage.jpg"
+              alt="Perfil"
+              className="relative w-72 md:w-96 rounded-full border-4 border-cyan-500 shadow-2xl"
+            />
             </div>
           </div>
         </div>

@@ -17,7 +17,7 @@ export default function Footer() {
         </div>
 
         <div className="flex gap-5 text-2xl">
-          <a href="#">
+          <a href="www.linkedin.com/in/armando-garcía-299096385">
             <FaGithub />
           </a>
 
